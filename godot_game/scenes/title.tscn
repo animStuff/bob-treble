@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bpcrw2ja5okvf"]
+
+[ext_resource type="Script" uid="uid://qtb2dupexxay" path="res://scripts/title.gd" id="1_b3w7a"]
+[ext_resource type="Texture2D" uid="uid://c0p87u4w4nwsi" path="res://assets/bg/plaY_butto.png" id="1_p6dhs"]
+[ext_resource type="Texture2D" uid="uid://7v6gv0wt60ot" path="res://assets/bg/quit button.png" id="2_pyl7j"]
+[ext_resource type="Texture2D" uid="uid://dugddd0tm8jcy" path="res://assets/bg/title.png" id="3_b3w7a"]
+[ext_resource type="FontFile" uid="uid://dyypg57ljwy1b" path="res://assets/bg/SigmarOne-Regular.ttf" id="5_4rr2b"]
+
+[node name="Title" type="Control" unique_id=1078042293]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_b3w7a")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=380673072]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_b3w7a")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=760754241]
+layout_mode = 0
+offset_left = 669.4381
+offset_top = 285.65002
+offset_right = 913.4381
+offset_bottom = 405.65002
+
+[node name="PLAY" type="Button" parent="HBoxContainer" unique_id=1287137540]
+self_modulate = Color(0.3882353, 0.3882353, 0.3019608, 1)
+texture_filter = 4
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+icon = ExtResource("1_p6dhs")
+flat = true
+expand_icon = true
+
+[node name="QUIT" type="Button" parent="HBoxContainer" unique_id=28382098]
+self_modulate = Color(0.39, 0.39, 0.30029997, 1)
+texture_filter = 4
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+icon = ExtResource("2_pyl7j")
+flat = true
+expand_icon = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=787490835]
+texture_filter = 4
+layout_mode = 0
+offset_left = 491.7762
+offset_top = -12.620468
+offset_right = 1082.8588
+offset_bottom = 194.2571
+theme_override_colors/default_color = Color(0.27058825, 0.27058825, 0.20784314, 1)
+theme_override_fonts/normal_font = ExtResource("5_4rr2b")
+theme_override_font_sizes/normal_font_size = 70
+text = "Bob Treble"
+horizontal_alignment = 1
+vertical_alignment = 1

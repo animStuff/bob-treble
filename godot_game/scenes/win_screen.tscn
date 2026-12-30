@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://02s8rxtbdmry"]
+
+[ext_resource type="Script" uid="uid://wgax3fwrxm4c" path="res://scripts/load_title.gd" id="1_erk2x"]
+[ext_resource type="FontFile" uid="uid://dyypg57ljwy1b" path="res://assets/bg/SigmarOne-Regular.ttf" id="1_wv5lq"]
+
+[node name="Win Screen" type="Control" unique_id=92059653]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_erk2x")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1033877592]
+texture_filter = 4
+layout_mode = 0
+offset_left = 254.12637
+offset_top = 211.46703
+offset_right = 880.7023
+offset_bottom = 480.45795
+theme_override_colors/default_color = Color(0.27058825, 0.27058825, 0.20784314, 1)
+theme_override_fonts/normal_font = ExtResource("1_wv5lq")
+theme_override_font_sizes/normal_font_size = 70
+text = "FINE. "
+horizontal_alignment = 1
+vertical_alignment = 1
