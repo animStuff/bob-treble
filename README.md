@@ -1,6 +1,6 @@
 # bob-treble
-- a and d to move right left along with spacebar to jump
-- x to attack
-- play all the notes in the correct order to win
-- the song u end up playing is beethoven's ODE TO JOY in this demo
-- the exe build i available under public releases
+-In the platformer game, bob treble. Controls to attack .i.e hit the notes are x
+and the standard movements a for left, d for right and space to Jump remain the same.
+
+-(the song u end up plaYing if u get the fine screen is beethovens ODE TO JOY)
+-(Future plans remain and this is Just a demo)
