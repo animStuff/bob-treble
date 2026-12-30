@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cb1jk8rvrqtdt"]
+
+[ext_resource type="PackedScene" uid="uid://bqk713kr2xpq7" path="res://scenes/background.tscn" id="1_lnu2h"]
+[ext_resource type="Script" uid="uid://b5x2551bv3w6p" path="res://scripts/camera_2d.gd" id="2_iywne"]
+[ext_resource type="PackedScene" uid="uid://cf5ry84ixv83j" path="res://scenes/character.tscn" id="2_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://b2bpgek6sbecj" path="res://scenes/quarter_note.tscn" id="3_iywne"]
+[ext_resource type="Script" uid="uid://b1hho04y8k7ew" path="res://scenes/place_music.gd" id="4_iywne"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_4dvvg"]
+distance = -169.63501
+
+[node name="game" type="Node2D" unique_id=655872973]
+position = Vector2(480, 392)
+
+[node name="bg" parent="." unique_id=1372914133 instance=ExtResource("1_lnu2h")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=435112470]
+zoom = Vector2(3, 3)
+script = ExtResource("2_iywne")
+
+[node name="Character" parent="." unique_id=1960081567 instance=ExtResource("2_lbhrr")]
+position = Vector2(-46.61035, 10.033264)
+
+[node name="below_staticb" type="StaticBody2D" parent="." unique_id=1885646982]
+position = Vector2(0, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="below_staticb" unique_id=790589206]
+position = Vector2(7.1842346, -41.736816)
+shape = SubResource("WorldBoundaryShape2D_4dvvg")
+
+[node name="musical_notes" type="Node2D" parent="." unique_id=1017427623]
+script = ExtResource("4_iywne")
+
+[node name="note1" parent="musical_notes" unique_id=1631843481 instance=ExtResource("3_iywne")]
+position = Vector2(-48.311, 40)
+
+[node name="note2" parent="musical_notes" unique_id=299200063 instance=ExtResource("3_iywne")]
+position = Vector2(65.24109, -23.084288)
+
+[node name="note3" parent="musical_notes" unique_id=739111742 instance=ExtResource("3_iywne")]
+position = Vector2(-12.772, 30.5)

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b2bpgek6sbecj"]
+
+[ext_resource type="Script" uid="uid://bigruh3ea3v6f" path="res://scripts/note_plaY.gd" id="1_bjq56"]
+[ext_resource type="Texture2D" uid="uid://didmnuthqrplr" path="res://assets/bg/QUARTER.png" id="2_bjq56"]
+
+[node name="qnote_staticb" type="StaticBody2D" unique_id=1274449914 groups=["notes"]]
+position = Vector2(0, 0.09600098)
+scale = Vector2(0.015, 0.015)
+script = ExtResource("1_bjq56")
+
+[node name="soundP" type="AudioStreamPlayer2D" parent="." unique_id=541945809]
+scale = Vector2(0.93333334, 0.93333334)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=50419967]
+self_modulate = Color(0.95767754, 1, 0.9456234, 1)
+texture_filter = 4
+position = Vector2(13.05191, 418.72043)
+scale = Vector2(2.5535834, 2.436969)
+texture = ExtResource("2_bjq56")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=329668323]
+position = Vector2(25.536818, 15.737388)
+scale = Vector2(54.976006, 54.89822)
+build_mode = 1
+polygon = PackedVector2Array(-6.9339366, -11.5185, 6.8808675, -11.476322, 13.357477, -0.26276174, 6.543917, 11.131071, -7.3602915, 11.128117, -7.464719, 29.463333, -13.765058, 29.463333, -13.841337, -0.046092868)
